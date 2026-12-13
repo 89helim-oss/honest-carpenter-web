@@ -27,7 +27,7 @@ export default async function ServicePage({ params }) {
   if (!s) notFound();
   const crumbs = [
     { name: '홈', path: '/' },
-    { name: '서비스', path: '/services/' },
+    { name: '시공 분야', path: '/services/' },
     { name: s.name, path: `/services/${s.slug}/` },
   ];
   const works = getAllProjects().filter((p) => p.scope.includes(s.scopeKey)).slice(0, 3).map(toCard);
@@ -64,7 +64,7 @@ export default async function ServicePage({ params }) {
         </div>
       ) : null}
       <div className="wrap narrow">
-        <h2>다른 서비스</h2>
+        <h2>다른 시공 분야</h2>
         <ul className="plain">
           {others.map((o) => (
             <li key={o.slug}><Link href={`/services/${o.slug}/`}>{o.name}</Link></li>

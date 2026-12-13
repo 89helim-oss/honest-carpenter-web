@@ -7,7 +7,7 @@ import { withBase } from '@/lib/utils';
 const NAV = [
   { href: '/about/', label: '소개' },
   { href: '/works/', label: '시공사례' },
-  { href: '/services/', label: '서비스' },
+  { href: '/services/', label: '시공 분야' },
   { href: '/process/', label: '진행과정' },
   { href: '/faq/', label: '자주 묻는 질문' },
   { href: '/contact/', label: '문의' },

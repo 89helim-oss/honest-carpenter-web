@@ -19,7 +19,7 @@ export default function Footer() {
         <div>
           <p className="eyebrow">바로가기</p>
           <p><Link href="/works/">시공사례</Link></p>
-          <p><Link href="/services/">서비스</Link></p>
+          <p><Link href="/services/">시공 분야</Link></p>
           <p><Link href="/faq/">자주 묻는 질문</Link></p>
         </div>
         <div>

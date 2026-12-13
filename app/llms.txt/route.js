@@ -24,7 +24,7 @@ export function GET() {
     `- [자주 묻는 질문](${abs('/faq/')}): 반셀프, 가견적, 지역, 방음 등`,
     `- [문의](${abs('/contact/')}): 문자 문의 양식`,
     '',
-    '## 서비스',
+    '## 시공 분야',
     ...SERVICES.map((s) => `- [${s.name}](${abs(`/services/${s.slug}/`)}): ${s.short}`),
     '',
     '## 시공사례',

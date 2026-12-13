@@ -70,7 +70,7 @@ export default async function WorkPage({ params }) {
         {html ? <div className="prose" dangerouslySetInnerHTML={{ __html: html }} /> : null}
         {services.length ? (
           <p className="svc-links">
-            관련 서비스:{' '}
+            관련 시공 분야:{' '}
             {services.map((s, i) => (
               <span key={s.slug}>{i ? ', ' : ''}<Link href={`/services/${s.slug}/`}>{s.name}</Link></span>
             ))}

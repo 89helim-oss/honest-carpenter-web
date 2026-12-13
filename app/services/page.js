@@ -6,21 +6,21 @@ import { pageMeta } from '@/lib/meta';
 import { breadcrumb } from '@/lib/schema';
 
 export const metadata = pageMeta({
-  title: '서비스 · 합판 인테리어, 다찌 제작, 방음 시공',
+  title: '시공 분야 · 합판 인테리어, 구축 아파트 인테리어, 다찌 제작, 방음 시공',
   description:
-    '어니스트카펜터의 시공 서비스. 합판 인테리어, 다찌 제작, 방음 시공, 철거·전기·페인트·도배·설비·바닥 연계 시공을 반셀프 방식으로 진행합니다.',
+    '어니스트카펜터의 시공 분야. 합판 인테리어, 구축 아파트 인테리어, 다찌 제작, 방음 시공, 철거·전기·페인트·도배·설비·바닥 연계 시공을 반셀프 방식으로 진행합니다.',
   path: '/services/',
 });
 
-const crumbs = [{ name: '홈', path: '/' }, { name: '서비스', path: '/services/' }];
+const crumbs = [{ name: '홈', path: '/' }, { name: '시공 분야', path: '/services/' }];
 
 export default function Services() {
   return (
     <div className="page">
       <div className="wrap">
         <Crumbs items={crumbs} />
-        <p className="eyebrow">Services</p>
-        <h1>서비스</h1>
+        <p className="eyebrow">Fields of work</p>
+        <h1>시공 분야</h1>
         <p className="lead">목공을 중심으로, 공간이 완성되는 데 필요한 공정을 연결합니다.</p>
         <ul className="svc-list big">
           {SERVICES.map((s) => (
