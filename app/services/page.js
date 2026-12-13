@@ -8,7 +8,7 @@ import { breadcrumb } from '@/lib/schema';
 export const metadata = pageMeta({
   title: '서비스 · 합판 인테리어, 다찌 제작, 방음 시공',
   description:
-    '어니스트카펜터의 시공 서비스. 합판 인테리어, 다찌 제작, 방음 시공, 목공·전기 연계 시공을 반셀프 방식으로 진행합니다.',
+    '어니스트카펜터의 시공 서비스. 합판 인테리어, 다찌 제작, 방음 시공, 철거·전기·페인트·도배·설비·바닥 연계 시공을 반셀프 방식으로 진행합니다.',
   path: '/services/',
 });
 

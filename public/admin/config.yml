@@ -52,7 +52,7 @@ collections:
         name: scope
         widget: select
         multiple: true
-        options: ["합판 인테리어", "다찌 제작", "방음 시공", "목공·전기 연계", "반셀프", "반턴키"]
+        options: ["합판 인테리어", "다찌 제작", "방음 시공", "연계 시공", "반셀프", "반턴키"]
         required: false
       - label: 한 줄 요약
         name: summary

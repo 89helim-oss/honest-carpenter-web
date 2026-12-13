@@ -7,6 +7,7 @@ import { getAllProjects, toCard } from '@/lib/projects';
 import { STRENGTHS, SERVICES, PROCESS, FAQ } from '@/lib/content';
 import { pageMeta } from '@/lib/meta';
 import { faqPage } from '@/lib/schema';
+import { withBase } from '@/lib/utils';
 
 const TITLE = `${SITE.name} | 서울·경기 ${SITE.tagline}`;
 
@@ -30,7 +31,7 @@ export default function Home() {
               주거와 상업공간의 목공을 맡습니다. 자재비는 실비로 정산하고, 인건비는 투명하게 청구합니다. 서울·경기에서 작업합니다.
             </p>
             <div className="actions">
-              <Link href="/contact/" className="btn btn-solid">무료 실측·가견적 문의</Link>
+              <a href={withBase('/inquiry/')} className="btn btn-solid">무료 실측·가견적 문의</a>
               <Link href="/works/" className="btn">시공사례 보기</Link>
             </div>
           </div>

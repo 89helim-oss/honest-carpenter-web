@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
+import { withBase } from '@/lib/utils';
 
 const NAV = [
   { href: '/about/', label: '소개' },
@@ -27,6 +28,7 @@ export default function Header() {
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} aria-current={pathname.startsWith(n.href) ? 'page' : undefined}>{n.label}</Link>
           ))}
+          <a href={withBase('/inquiry/')} className="nav-cta">견적 문의</a>
         </nav>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="m-nav" onClick={() => setOpen(!open)}>
           {open ? '닫기' : '메뉴'}
@@ -36,6 +38,7 @@ export default function Header() {
         {NAV.map((n) => (
           <Link key={n.href} href={n.href}>{n.label}</Link>
         ))}
+        <a href={withBase('/inquiry/')} className="nav-cta-m">견적 문의 (단계별 작성)</a>
       </nav>
     </header>
   );

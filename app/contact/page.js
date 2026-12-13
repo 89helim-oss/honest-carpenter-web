@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 import CopyInquiry from '@/components/CopyInquiry';
 import { pageMeta } from '@/lib/meta';
 import { breadcrumb } from '@/lib/schema';
-import { abs } from '@/lib/utils';
+import { abs, withBase } from '@/lib/utils';
 
 export const metadata = pageMeta({
   title: '시공 문의 · 무료 현장 실측과 가견적',
@@ -32,9 +32,14 @@ export default function Contact() {
         <p className="lead">
           문의는 문자로 받습니다. 현장 작업 중에는 소음 때문에 전화를 받기 어려워서, 아래 내용을 문자로 남겨 주시면 확인 후 순차적으로 안내드립니다.
         </p>
+        <div className="panel quick">
+          <h2>질문에 답하면 문의 내용이 자동으로 만들어져요</h2>
+          <p className="small">공간 유형, 지역, 평수, 분위기를 차례로 고르면 문자 내용이 완성됩니다. 직접 적는 것보다 빠릅니다.</p>
+          <a href={withBase('/inquiry/')} className="btn btn-solid">단계별로 견적 문의하기</a>
+        </div>
         <div className="contact-grid">
           <div className="panel">
-            <h2>문자에 이렇게 적어 주세요</h2>
+            <h2>직접 문자로 보내실 때는 이렇게 적어 주세요</h2>
             <pre className="tpl">{SITE.inquiryTemplate}</pre>
             <CopyInquiry text={SITE.inquiryTemplate} phone={SITE.phone.replace(/-/g, '')} />
             <p className="small">도면이 있거나 예산이 정해져 있다면 함께 알려 주세요. 가견적에 도움이 됩니다. 현장 실측과 가견적은 무료입니다.</p>

@@ -63,6 +63,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav-desktop { display: none; gap: 26px; font-size: 15px; }
 .nav-desktop a { text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
 .nav-desktop a:hover, .nav-desktop a[aria-current="page"] { border-bottom-color: var(--walnut); }
+.nav-desktop .nav-cta { background: var(--ink); color: var(--ivory); padding: 8px 16px; border: 1px solid var(--ink); font-weight: 600; }
+.nav-desktop .nav-cta:hover { background: var(--walnut); border-color: var(--walnut); color: #fff; }
+.nav-mobile .nav-cta-m { background: var(--ink); color: var(--ivory); font-weight: 600; }
+.panel.quick { margin-top: 32px; }
+.panel.quick .btn { margin-top: 8px; }
 .menu-btn { min-height: 44px; padding: 0 16px; background: transparent; border: 1px solid var(--ink); font: 600 14.5px var(--font); color: var(--ink); cursor: pointer; }
 .nav-mobile { border-top: 1px solid var(--line); background: var(--paper); }
 .nav-mobile[hidden] { display: none; }
