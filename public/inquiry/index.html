@@ -78,7 +78,7 @@ const CONFIG = {
   space:  ["카페","바 / 혼술바","식당 / 레스토랑","미용실 / 뷰티샵","사무실","체육관 / 학원","아파트 / 주택","기타 공간"],
   region: [
     { t:"수도권", s:"서울 · 경기 · 인천" },
-    { t:"그 외 지방", s:"출장 · 숙식 제공 필요" }
+    { t:"그 외 지방", s:"전국 출장 가능" }
   ],
   state: [
     { t:"철거부터 필요해요", s:"기존 시설물 철거 포함", k:1.15 },
@@ -112,7 +112,7 @@ function render() {
   $("back").style.visibility = step === 0 ? "hidden" : "visible";
   let h = "";
   if (id === "space") h = `<h1>어떤 공간인가요?</h1><p class="hint">시공하실 공간 유형을 골라 주세요.</p>` + optList(CONFIG.space,"space",true);
-  if (id === "region") h = `<h1>어느 지역인가요?</h1><p class="hint">수도권 외 지방은 출장 시공도 가능합니다. (숙식 제공 필요)</p>` + optList(CONFIG.region,"region");
+  if (id === "region") h = `<h1>어느 지역인가요?</h1><p class="hint">수도권 외 지방도 전국 출장 시공이 가능합니다.</p>` + optList(CONFIG.region,"region");
   if (id === "pyeong") h = `<h1>공간은 몇 평인가요?</h1><p class="hint">대략이어도 괜찮아요. 시공 범위가 되는 면적을 적어 주세요.</p>
     <input type="number" id="py" inputmode="decimal" min="1" placeholder="예) 12" value="${A.pyeong}"><div class="chips">${[7,10,15,20,25].map(n=>`<button class="chip ${!A.over30 && A.pyeong==n?'on':''}" data-p="${n}">${n}평</button>`).join("")}<button class="chip ${A.over30?'on':''}" data-over="1">30평 이상</button></div>
     ${A.over30 ? `<p class="note" style="margin-top:10px">30평 이상이시군요. 다음 단계의 <b>상세 설명</b>에 대략적인 평수를 꼭 적어 주세요.</p>` : ""}`;
