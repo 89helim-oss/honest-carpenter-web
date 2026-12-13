@@ -28,7 +28,7 @@ export default function Home() {
             <p className="eyebrow">Semi-self interior · Carpenter team</p>
             <h1>목수가 직접 짓는<br />반셀프 인테리어</h1>
             <p className="lead">
-              주거와 상업공간의 목공을 맡습니다. 자재비는 실비로 정산하고, 인건비는 투명하게 청구합니다. 서울·경기에서 작업합니다.
+              주거와 상업공간의 목공을 맡습니다. 자재비는 실비로 정산하고, 인건비는 투명하게 청구합니다. 서울·경기에서 작업하고 전국 출장도 가능합니다.
             </p>
             <div className="actions">
               <a href={withBase('/inquiry/')} className="btn btn-solid">무료 실측·가견적 문의</a>

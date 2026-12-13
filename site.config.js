@@ -22,8 +22,8 @@ const SITE = {
   address: null,
   // 예) { postalCode: '12345', region: '경기도', locality: '시흥시', street: '○○로 12' }
 
-  areaServed: ['서울특별시', '경기도'],
-  areaNote: '서울·경기 남부·경기 북부 (숙식 제공 시 지방 출장 가능)',
+  areaServed: ['서울특별시', '경기도', '대한민국'],
+  areaNote: '서울·경기 및 전국 출장 가능',
 
   sns: {
     instagram: 'https://www.instagram.com/honest__carpenter',
