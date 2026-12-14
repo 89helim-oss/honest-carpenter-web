@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Crumbs from '@/components/Crumbs';
 import JsonLd from '@/components/JsonLd';
-import { SERVICES } from '@/lib/content';
+import { SERVICES, EXTRA_WORKS } from '@/lib/content';
 import { pageMeta } from '@/lib/meta';
 import { breadcrumb } from '@/lib/schema';
 
@@ -29,6 +29,15 @@ export default function Services() {
                 <h2>{s.name}</h2>
                 <p>{s.short}</p>
               </Link>
+            </li>
+          ))}
+        </ul>
+        <h2 className="extra-title">이런 공사도 맡습니다</h2>
+        <ul className="extra-list">
+          {EXTRA_WORKS.map((e) => (
+            <li key={e.name}>
+              <h3>{e.name}</h3>
+              <p>{e.text}</p>
             </li>
           ))}
         </ul>

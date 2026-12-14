@@ -4,7 +4,7 @@ import Photo from '@/components/Photo';
 import WorkCard from '@/components/WorkCard';
 import JsonLd from '@/components/JsonLd';
 import { getAllProjects, toCard } from '@/lib/projects';
-import { STRENGTHS, SERVICES, PROCESS, FAQ } from '@/lib/content';
+import { STRENGTHS, SERVICES, EXTRA_WORKS, PROCESS, FAQ } from '@/lib/content';
 import { pageMeta } from '@/lib/meta';
 import { faqPage } from '@/lib/schema';
 import { withBase } from '@/lib/utils';
@@ -75,8 +75,8 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap">
-          <p className="eyebrow">Services</p>
-          <h2>할 수 있는 시공</h2>
+          <p className="eyebrow">Fields of work</p>
+          <h2>시공 분야</h2>
           <ul className="svc-list">
             {SERVICES.map((s) => (
               <li key={s.slug}>
@@ -91,6 +91,21 @@ export default function Home() {
       </section>
 
       <section className="section tint">
+        <div className="wrap">
+          <p className="eyebrow">Also</p>
+          <h2>이런 공사도 맡습니다</h2>
+          <ul className="extra-list">
+            {EXTRA_WORKS.map((e) => (
+              <li key={e.name}>
+                <h3>{e.name}</h3>
+                <p>{e.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="wrap">
           <p className="eyebrow">Process</p>
           <h2>문의부터 정산까지</h2>

@@ -1,6 +1,6 @@
 import SITE from '@/site.config';
 import { abs } from '@/lib/utils';
-import { SERVICES } from '@/lib/content';
+import { SERVICES, EXTRA_WORKS } from '@/lib/content';
 import { getAllProjects } from '@/lib/projects';
 
 export const dynamic = 'force-static';
@@ -26,6 +26,7 @@ export function GET() {
     '',
     '## 시공 분야',
     ...SERVICES.map((s) => `- [${s.name}](${abs(`/services/${s.slug}/`)}): ${s.short}`),
+    ...EXTRA_WORKS.map((e) => `- ${e.name}: ${e.text}`),
     '',
     '## 시공사례',
     ...works.map((w) => `- [${w.title}](${abs(`/works/${w.slug}/`)}): ${w.summary}`),
