@@ -93,15 +93,13 @@ export default function Home() {
       <section className="section tint">
         <div className="wrap">
           <p className="eyebrow">Also</p>
-          <h2>이런 공사도 맡습니다</h2>
-          <ul className="extra-list">
+          <h2>그 외 시공</h2>
+          <ul className="extra-chips">
             {EXTRA_WORKS.map((e) => (
-              <li key={e.name}>
-                <h3>{e.name}</h3>
-                <p>{e.text}</p>
-              </li>
+              <li key={e.name}>{e.name}</li>
             ))}
           </ul>
+          <p className="extra-note">아파트, 주택, 상가, 사무실 등 일부분만 필요한 공사도 가능합니다.</p>
         </div>
       </section>
 

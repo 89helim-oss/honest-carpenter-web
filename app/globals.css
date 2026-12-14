@@ -232,3 +232,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .extra-list p { margin: 0; color: var(--mute); font-size: 15.5px; }
 .extra-title { margin: 56px 0 0; font-size: 22px; }
 @media (min-width: 760px) { .extra-list { grid-template-columns: repeat(3, 1fr); } }
+
+/* 그 외 시공: 핵심만 칩으로 */
+.extra-chips { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.extra-chips li { padding: 12px 18px; border: 1px solid var(--ink); font-weight: 600; font-size: 16px; background: transparent; }
+.extra-note { margin: 16px 0 0; color: var(--mute); font-size: 15.5px; }
